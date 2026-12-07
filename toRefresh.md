@@ -4,3 +4,4 @@ As you work through this exercise, write down anything that you needed to look u
 
 - I never used float so I looked up how to declare and initialize a float variable.
 - I had to look up Java String method join
+- I didnt know how to iterate through over the entries in the Map

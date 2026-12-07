@@ -33,21 +33,28 @@ public class Person {
   public static void main(String[] args) {
     // Create an instance of Person
 
+
     // Create another instance of Person with a different name and age and
     // assign it to a different variable
 
+
     // Print the first person
+
 
     // Print the second person
 
+
     // Get the name of the first person and store it in a local variable
+
 
     // Using the birthYear method, get the birth year of the first person
     // and store it in a local variable. Input the actual current year (e.g. 2025)
     // as the argument.
 
+
     // In a separate statement, print the local variable holding the birth year.
 
+    
     /**
      * Terminology!
      * 
