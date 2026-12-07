@@ -24,7 +24,7 @@ public class ArrayPractice {
 
     // Iterate over the array using a for-each loop and print out each item
     for(String word : words)
-    {
+    { 
       System.out.println(word);
     }
 
